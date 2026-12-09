@@ -1,0 +1,244 @@
+<scene version="2.1.0">
+
+<!-- ens_002: generato da generate_ensemble.py (ensemble-1.0), seed 20261004. NON modificare a mano: si rigenera dal seed. -->
+
+	<integrator type="path" id="elm__0" name="elm__0">
+		<integer name="max_depth" value="-1"/>
+	</integrator>
+
+<!-- Materials -->
+
+	<bsdf type="diffuse" id="mat-itu_brick" name="mat-itu_brick">
+		<rgb value="0.65 0.30 0.20" name="reflectance"/>
+	</bsdf>
+
+	<bsdf type="diffuse" id="mat-itu_chipboard" name="mat-itu_chipboard">
+		<rgb value="0.70 0.55 0.35" name="reflectance"/>
+	</bsdf>
+
+	<bsdf type="diffuse" id="mat-itu_concrete" name="mat-itu_concrete">
+		<rgb value="0.60 0.60 0.60" name="reflectance"/>
+	</bsdf>
+
+	<bsdf type="diffuse" id="mat-itu_metal" name="mat-itu_metal">
+		<rgb value="0.70 0.70 0.70" name="reflectance"/>
+	</bsdf>
+
+	<bsdf type="diffuse" id="mat-itu_plasterboard" name="mat-itu_plasterboard">
+		<rgb value="0.90 0.88 0.85" name="reflectance"/>
+	</bsdf>
+
+	<bsdf type="diffuse" id="mat-itu_wood" name="mat-itu_wood">
+		<rgb value="0.45 0.30 0.15" name="reflectance"/>
+	</bsdf>
+
+	<bsdf type="radio-material" id="mat-human" name="mat-human">
+		<float name="relative_permittivity" value="60.0"/>
+		<float name="conductivity" value="1.5"/>
+		<rgb name="color" value="0.8 0.6 0.4"/>
+	</bsdf>
+
+<!-- Shapes -->
+
+	<shape type="ply" id="shell_00" name="shell_00">
+		<string name="filename" value="meshes/ceiling.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_concrete" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="shell_01" name="shell_01">
+		<string name="filename" value="meshes/floor.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_concrete" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="shell_02" name="shell_02">
+		<string name="filename" value="meshes/partition_0_0.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_plasterboard" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="shell_03" name="shell_03">
+		<string name="filename" value="meshes/partition_0_1.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_plasterboard" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="shell_04" name="shell_04">
+		<string name="filename" value="meshes/wall_E.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_brick" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="shell_05" name="shell_05">
+		<string name="filename" value="meshes/wall_N.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_brick" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="shell_06" name="shell_06">
+		<string name="filename" value="meshes/wall_S.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_brick" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="shell_07" name="shell_07">
+		<string name="filename" value="meshes/wall_W.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_brick" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="furn_00_chair" name="furn_00_chair">
+		<string name="filename" value="../../meshes/open_space_room/meshes/sedia_r1.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<transform name="to_world">
+			<translate x="2.650000" y="-2.750000" z="0"/>
+			<rotate z="1" angle="180.0"/>
+			<translate x="-0.867105" y="2.335546" z="0"/>
+		</transform>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="furn_01_chair" name="furn_01_chair">
+		<string name="filename" value="../../meshes/open_space_room/meshes/sedia_r1.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<transform name="to_world">
+			<translate x="2.650000" y="-2.750000" z="0"/>
+			<rotate z="1" angle="270.0"/>
+			<translate x="-2.704743" y="0.879456" z="0"/>
+		</transform>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="furn_02_cabinet" name="furn_02_cabinet">
+		<string name="filename" value="../../meshes/open_space_room/meshes/armadio_arch_1.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<transform name="to_world">
+			<translate x="-1.400000" y="2.975000" z="0"/>
+			<rotate z="1" angle="180.0"/>
+			<translate x="3.043934" y="2.523311" z="0"/>
+		</transform>
+		<ref id="mat-itu_metal" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="furn_03_table" name="furn_03_table">
+		<string name="filename" value="../../meshes/cross_validation_room_activity/meshes/tavolo_t1.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<transform name="to_world">
+			<translate x="-6.900000" y="0.800000" z="0"/>
+			<rotate z="1" angle="90.0"/>
+			<translate x="-1.030643" y="-0.775648" z="0"/>
+		</transform>
+		<ref id="mat-itu_metal" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="furn_04_coat_stand" name="furn_04_coat_stand">
+		<string name="filename" value="../../meshes/unknown_room_cluttered_activity/meshes/appendiabiti_1.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<transform name="to_world">
+			<translate x="7.150000" y="-0.000000" z="0"/>
+			<rotate z="1" angle="180.0"/>
+			<translate x="2.687909" y="-3.852016" z="0"/>
+		</transform>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="furn_05_planter" name="furn_05_planter">
+		<string name="filename" value="../../meshes/open_space_room/meshes/fioriera_1.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<transform name="to_world">
+			<translate x="-0.300000" y="3.100000" z="0"/>
+			<rotate z="1" angle="270.0"/>
+			<translate x="0.923291" y="-3.197166" z="0"/>
+		</transform>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="furn_06_table" name="furn_06_table">
+		<string name="filename" value="../../meshes/cross_validation_room_activity/meshes/tavolo_t1.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<transform name="to_world">
+			<translate x="-6.900000" y="0.800000" z="0"/>
+			<rotate z="1" angle="90.0"/>
+			<translate x="2.786650" y="-1.307892" z="0"/>
+		</transform>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="furn_07_planter" name="furn_07_planter">
+		<string name="filename" value="../../meshes/open_space_room/meshes/fioriera_1.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<transform name="to_world">
+			<translate x="-0.300000" y="3.100000" z="0"/>
+			<rotate z="1" angle="180.0"/>
+			<translate x="1.644102" y="3.851858" z="0"/>
+		</transform>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="furn_08_planter" name="furn_08_planter">
+		<string name="filename" value="../../meshes/open_space_room/meshes/fioriera_1.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<transform name="to_world">
+			<translate x="-0.300000" y="3.100000" z="0"/>
+			<rotate z="1" angle="90.0"/>
+			<translate x="-0.222375" y="-1.705727" z="0"/>
+		</transform>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="furn_09_desk" name="furn_09_desk">
+		<string name="filename" value="../../meshes/rectroom_furnished_sim/meshes/scrivania_g1.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<transform name="to_world">
+			<translate x="3.700000" y="1.200000" z="0"/>
+			<rotate z="1" angle="90.0"/>
+			<translate x="-2.687833" y="-3.751858" z="0"/>
+		</transform>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="furn_10_drawer" name="furn_10_drawer">
+		<string name="filename" value="../../meshes/cross_validation_room_activity/meshes/cassettiera_mid.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<transform name="to_world">
+			<translate x="-3.100000" y="-0.000000" z="0"/>
+			<rotate z="1" angle="180.0"/>
+			<translate x="2.307371" y="1.297284" z="0"/>
+		</transform>
+		<ref id="mat-itu_chipboard" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="furn_11_bookshelf" name="furn_11_bookshelf">
+		<string name="filename" value="../../meshes/open_space_room/meshes/libreria_1.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<transform name="to_world">
+			<translate x="3.700000" y="1.500000" z="0"/>
+			<rotate z="1" angle="0.0"/>
+			<translate x="-0.222375" y="-2.922714" z="0"/>
+		</transform>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="furn_12_desk" name="furn_12_desk">
+		<string name="filename" value="../../meshes/rectroom_furnished_sim/meshes/scrivania_g1.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<transform name="to_world">
+			<translate x="3.700000" y="1.200000" z="0"/>
+			<rotate z="1" angle="90.0"/>
+			<translate x="-2.286166" y="3.751858" z="0"/>
+		</transform>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="furn_13_table" name="furn_13_table">
+		<string name="filename" value="../../meshes/cross_validation_room_activity/meshes/tavolo_t1.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<transform name="to_world">
+			<translate x="-6.900000" y="0.800000" z="0"/>
+			<rotate z="1" angle="0.0"/>
+			<translate x="0.760194" y="-0.655888" z="0"/>
+		</transform>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="furn_14_chair" name="furn_14_chair">
+		<string name="filename" value="../../meshes/open_space_room/meshes/sedia_r1.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<transform name="to_world">
+			<translate x="2.650000" y="-2.750000" z="0"/>
+			<rotate z="1" angle="0.0"/>
+			<translate x="-0.431292" y="1.421376" z="0"/>
+		</transform>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="furn_15_planter" name="furn_15_planter">
+		<string name="filename" value="../../meshes/open_space_room/meshes/fioriera_1.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<transform name="to_world">
+			<translate x="-0.300000" y="3.100000" z="0"/>
+			<rotate z="1" angle="0.0"/>
+			<translate x="2.790384" y="3.851858" z="0"/>
+		</transform>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+
+</scene>

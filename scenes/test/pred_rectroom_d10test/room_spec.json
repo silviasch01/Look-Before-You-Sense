@@ -1,0 +1,252 @@
+{
+ "room_id": "pred_rectroom_d10test",
+ "source_xml": "scenes/test/rectroom_furnished_sim/rectroom_furnished_sim.xml",
+ "Lx": 9.100000381469727,
+ "Ly": 4.0,
+ "Lz": 3.0,
+ "room": [
+  [
+   -4.550000190734863,
+   -2.0,
+   0.0
+  ],
+  [
+   4.550000190734863,
+   2.0,
+   3.0
+  ]
+ ],
+ "activity_cell": [
+  -3.0,
+  2.7,
+  -2.0,
+  2.0
+ ],
+ "zones": {
+  "x_zones": [
+   [
+    1.5,
+    2.7
+   ],
+   [
+    0.0,
+    1.3
+   ],
+   [
+    -3.0,
+    -2.0
+   ]
+  ],
+  "fall_x_zones": [
+   [
+    1.5,
+    2.7
+   ],
+   [
+    0.0,
+    1.3
+   ],
+   [
+    -3.0,
+    -2.0
+   ]
+  ],
+  "y_range": [
+   -2.0,
+   2.0
+  ],
+  "walk_y_start": [
+   -2.0,
+   -0.5
+  ],
+  "walk_y_end": [
+   0.5,
+   2.0
+  ],
+  "fall_y_range": [
+   -2.0,
+   2.0
+  ]
+ },
+ "tx": [
+  -1.0,
+  1.89,
+  1.8
+ ],
+ "ris": [
+  4.400000190734863,
+  0.0,
+  1.5
+ ],
+ "rx": [
+  [
+   -4.25,
+   -1.066,
+   1.0
+  ],
+  [
+   -3.705,
+   0.064,
+   1.0
+  ],
+  [
+   -4.178,
+   1.617,
+   1.0
+  ],
+  [
+   -2.792,
+   -0.551,
+   1.0
+  ],
+  [
+   -3.082,
+   0.28,
+   1.0
+  ],
+  [
+   -2.847,
+   1.671,
+   1.0
+  ],
+  [
+   -1.608,
+   -1.321,
+   1.0
+  ],
+  [
+   -1.677,
+   -0.293,
+   1.0
+  ],
+  [
+   -1.897,
+   0.681,
+   1.0
+  ],
+  [
+   -0.373,
+   -1.279,
+   1.0
+  ],
+  [
+   -0.471,
+   -0.054,
+   1.0
+  ],
+  [
+   0.293,
+   0.842,
+   1.0
+  ],
+  [
+   1.202,
+   -1.45,
+   1.0
+  ],
+  [
+   1.057,
+   0.069,
+   1.0
+  ],
+  [
+   1.122,
+   0.763,
+   1.0
+  ],
+  [
+   2.526,
+   -0.87,
+   1.0
+  ],
+  [
+   1.977,
+   -0.28,
+   1.0
+  ],
+  [
+   1.778,
+   1.215,
+   1.0
+  ],
+  [
+   3.476,
+   -0.581,
+   1.0
+  ],
+  [
+   3.388,
+   0.038,
+   1.0
+  ],
+  [
+   2.697,
+   1.057,
+   1.0
+  ],
+  [
+   4.228,
+   -1.498,
+   1.0
+  ],
+  [
+   4.077,
+   0.217,
+   1.0
+  ],
+  [
+   4.047,
+   0.849,
+   1.0
+  ]
+ ],
+ "grid_pitch": null,
+ "rx_keepout": "per_rx",
+ "n_obstacles": 25,
+ "scene": {
+  "default": "scenes/test/pred_rectroom_d10test/pred_rectroom_d10test_activity.xml",
+  "IDLE": "scenes/test/pred_rectroom_d10test/pred_rectroom_d10test.xml"
+ },
+ "sampling": {
+  "method": "stratified_random_d10",
+  "cell_m": 1.15,
+  "d_train_min_m": 0.2,
+  "d_test_min_m": 0.5,
+  "seed": 20261117,
+  "n_test_requested": null,
+  "train_mode": "sim",
+  "positions_file": "results/d10/positions_rectroom.json"
+ },
+ "zones_from_registration": {
+  "x_zones": [
+   [
+    -2.4,
+    2.1
+   ]
+  ],
+  "fall_x_zones": [
+   [
+    -1.7,
+    1.4000000000000001
+   ]
+  ],
+  "y_range": [
+   -1.5,
+   1.5
+  ],
+  "walk_y_start": [
+   -1.5,
+   -0.4
+  ],
+  "walk_y_end": [
+   0.4,
+   1.5
+  ],
+  "fall_y_range": [
+   -0.8999999999999999,
+   0.8999999999999999
+  ]
+ },
+ "zone_reference": "sim",
+ "note": "17/11 (d10): punti di test nella training room; zone e scena di validazione di 'sim' (zone_reference), cosi' le 25 traiettorie sono quelle di dataset_v3_noris_rndmot"
+}

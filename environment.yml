@@ -1,0 +1,18 @@
+name: kwtl
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - numpy=2.4
+  - scipy=1.17
+  - pandas=3.0
+  - scikit-learn=1.9
+  - matplotlib=3.10
+  - seaborn=0.13
+  - h5py
+  - pip:
+      # level 2 only (ray tracing and training); CUDA 12.x drivers required
+      - sionna==2.0.0          # pulls sionna-rt 2.0.0, mitsuba 3.7.1, drjit 1.2.0
+      - torch==2.10.0
+      - tensorflow==2.21.0     # required by sionna

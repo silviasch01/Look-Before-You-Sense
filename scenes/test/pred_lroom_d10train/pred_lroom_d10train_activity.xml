@@ -1,0 +1,127 @@
+<scene version="2.1.0">
+
+<!-- lroom: pianta a L (12 x 9 m meno l'angolo NE, h 3.0 m), generata da generate_lroom.py. TX [-3.75, 4.3, 2.5], cella di attivita' [-5.5, -2.0, -3.0, -0.2]. Vedi la docstring dello script. -->
+
+	<integrator type="path" id="elm__0" name="elm__0">
+		<integer name="max_depth" value="-1"/>
+	</integrator>
+
+<!-- Materials -->
+
+	<bsdf type="diffuse" id="mat-itu_brick" name="mat-itu_brick">
+		<rgb value="0.65 0.30 0.20" name="reflectance"/>
+	</bsdf>
+
+	<bsdf type="diffuse" id="mat-itu_marble" name="mat-itu_marble">
+		<rgb value="0.85 0.85 0.80" name="reflectance"/>
+	</bsdf>
+
+	<bsdf type="diffuse" id="mat-itu_metal" name="mat-itu_metal">
+		<rgb value="0.70 0.70 0.70" name="reflectance"/>
+	</bsdf>
+
+	<bsdf type="diffuse" id="mat-itu_plasterboard" name="mat-itu_plasterboard">
+		<rgb value="0.90 0.88 0.85" name="reflectance"/>
+	</bsdf>
+
+	<bsdf type="diffuse" id="mat-itu_wood" name="mat-itu_wood">
+		<rgb value="0.45 0.30 0.15" name="reflectance"/>
+	</bsdf>
+
+	<bsdf type="radio-material" id="mat-human" name="mat-human">
+		<float name="relative_permittivity" value="60.0"/>
+		<float name="conductivity" value="1.5"/>
+		<rgb name="color" value="0.8 0.6 0.4"/>
+	</bsdf>
+
+<!-- Shapes -->
+
+	<shape type="ply" id="shell_00" name="shell_00">
+		<string name="filename" value="../lroom_activity/meshes/wall_S.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_brick" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="shell_01" name="shell_01">
+		<string name="filename" value="../lroom_activity/meshes/wall_E.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_brick" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="shell_02" name="shell_02">
+		<string name="filename" value="../lroom_activity/meshes/wall_W.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_brick" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="shell_03" name="shell_03">
+		<string name="filename" value="../lroom_activity/meshes/wall_N.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_brick" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="shell_04" name="shell_04">
+		<string name="filename" value="../lroom_activity/meshes/floor.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_marble" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="shell_05" name="shell_05">
+		<string name="filename" value="../lroom_activity/meshes/ceiling.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_plasterboard" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="shell_06" name="shell_06">
+		<string name="filename" value="../lroom_activity/meshes/corner_block.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_brick" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="furn_00_desk_1" name="furn_00_desk_1">
+		<string name="filename" value="../lroom_activity/meshes/furn_00_desk_1.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="furn_01_desk_2" name="furn_01_desk_2">
+		<string name="filename" value="../lroom_activity/meshes/furn_01_desk_2.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="furn_02_chair_1" name="furn_02_chair_1">
+		<string name="filename" value="../lroom_activity/meshes/furn_02_chair_1.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="furn_03_chair_2" name="furn_03_chair_2">
+		<string name="filename" value="../lroom_activity/meshes/furn_03_chair_2.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="furn_04_bookshelf" name="furn_04_bookshelf">
+		<string name="filename" value="../lroom_activity/meshes/furn_04_bookshelf.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="furn_05_cabinet_E" name="furn_05_cabinet_E">
+		<string name="filename" value="../lroom_activity/meshes/furn_05_cabinet_E.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_metal" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="furn_06_cabinet_W" name="furn_06_cabinet_W">
+		<string name="filename" value="../lroom_activity/meshes/furn_06_cabinet_W.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="furn_07_table_B" name="furn_07_table_B">
+		<string name="filename" value="../lroom_activity/meshes/furn_07_table_B.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="furn_08_planter" name="furn_08_planter">
+		<string name="filename" value="../lroom_activity/meshes/furn_08_planter.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_metal" name="bsdf"/>
+	</shape>
+
+<!-- Shape — person (posizione impostata a runtime) -->
+	<shape type="ply" id="person" name="person">
+		<string name="filename" value="../lroom_activity/meshes/person_silhouette.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-human" name="bsdf"/>
+	</shape>
+
+</scene>

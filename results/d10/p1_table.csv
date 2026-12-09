@@ -1,0 +1,5 @@
+room,f0_trained_in,acc_f0,acc_fG,acc_fE,rho
+L,rectangular room,78.2551,84.3776,87.3980,0.6696
+T,rectangular room,80.4127,85.3545,88.1164,0.6415
+rectangular,L-shaped room,78.6429,85.3571,85.3333,1.0036
+rectangular,T-shaped room,80.5952,85.3571,85.3333,1.0050

@@ -1,0 +1,75 @@
+
+=== Stadio A — energie e S(p)
+  carico dataset_har_activity.npz ...
+    X (5425, 200, 1272, 8)  in 229s
+    rx0   ||Hs||^2=1.8003  sigma^2=0.01066  ||Hd||^2 WALK=0.11021
+    rx1   ||Hs||^2=0.6890  sigma^2=0.01069  ||Hd||^2 WALK=0.12572
+    rx2   ||Hs||^2=0.9040  sigma^2=0.01067  ||Hd||^2 WALK=0.04257
+    rx3   ||Hs||^2=1.1639  sigma^2=0.01066  ||Hd||^2 WALK=0.21756
+    rx4   ||Hs||^2=1.4323  sigma^2=0.01097  ||Hd||^2 WALK=0.18183
+    rx5   ||Hs||^2=0.8407  sigma^2=0.01068  ||Hd||^2 WALK=0.03946
+    rx6   ||Hs||^2=1.1992  sigma^2=0.01065  ||Hd||^2 WALK=0.12152
+    rx7   ||Hs||^2=0.9805  sigma^2=0.01069  ||Hd||^2 WALK=0.37444
+    rx8   ||Hs||^2=0.6446  sigma^2=0.01069  ||Hd||^2 WALK=0.03334
+    rx9   ||Hs||^2=0.0611  sigma^2=0.01122  ||Hd||^2 WALK=0.02120
+    rx10  ||Hs||^2=1.7939  sigma^2=0.01066  ||Hd||^2 WALK=0.09646
+    rx11  ||Hs||^2=1.0389  sigma^2=0.01068  ||Hd||^2 WALK=0.04560
+    rx12  ||Hs||^2=1.2308  sigma^2=0.01067  ||Hd||^2 WALK=0.02080
+    rx13  ||Hs||^2=0.7404  sigma^2=0.01067  ||Hd||^2 WALK=0.06012
+    rx14  ||Hs||^2=0.6359  sigma^2=0.01067  ||Hd||^2 WALK=0.02422
+    rx15  ||Hs||^2=1.1103  sigma^2=0.01068  ||Hd||^2 WALK=0.01422
+    rx16  ||Hs||^2=0.9787  sigma^2=0.01077  ||Hd||^2 WALK=0.18926
+    rx17  ||Hs||^2=1.0521  sigma^2=0.01069  ||Hd||^2 WALK=0.01272
+    rx18  ||Hs||^2=0.6247  sigma^2=0.01070  ||Hd||^2 WALK=0.02713
+    rx19  ||Hs||^2=0.4573  sigma^2=0.01070  ||Hd||^2 WALK=0.02943
+    rx20  ||Hs||^2=0.7951  sigma^2=0.01069  ||Hd||^2 WALK=0.10618
+    rx21  ||Hs||^2=0.8868  sigma^2=0.01068  ||Hd||^2 WALK=0.01341
+    rx22  ||Hs||^2=0.1238  sigma^2=0.01116  ||Hd||^2 WALK=0.06302
+    rx23  ||Hs||^2=0.8820  sigma^2=0.01068  ||Hd||^2 WALK=0.01499
+    rx24  ||Hs||^2=0.7537  sigma^2=0.01068  ||Hd||^2 WALK=0.06921
+    rx25  ||Hs||^2=1.2411  sigma^2=0.01068  ||Hd||^2 WALK=0.03753
+    rx26  ||Hs||^2=1.7074  sigma^2=0.01067  ||Hd||^2 WALK=0.05812
+    rx27  ||Hs||^2=0.8361  sigma^2=0.01068  ||Hd||^2 WALK=0.03035
+    rx28  ||Hs||^2=0.4883  sigma^2=0.01067  ||Hd||^2 WALK=0.02807
+    rx29  ||Hs||^2=1.2552  sigma^2=0.01067  ||Hd||^2 WALK=0.01833
+    rx30  ||Hs||^2=0.6919  sigma^2=0.01066  ||Hd||^2 WALK=0.01824
+  -> results/sp_indicator/dataset_pred_cvroom_grid_noris_rndmot/energies.csv
+  completato in 252s
+
+=== Stadio B — ray tracing
+  stanza: pred_cvroom   (31 posizioni RX, TX a [5.0, 1.2, 1.8])
+    rx0   LOS=False  K=nandB  DS=14.4ns  path corpo=2.2  pot.corpo=0.0362  (1250 frame)
+    rx1   LOS=False  K=nandB  DS=9.8ns  path corpo=4.1  pot.corpo=0.0470  (1250 frame)
+    rx2   LOS=True  K=4.8dB  DS=6.8ns  path corpo=3.7  pot.corpo=0.0321  (1250 frame)
+    rx3   LOS=False  K=nandB  DS=9.3ns  path corpo=2.8  pot.corpo=0.0125  (1250 frame)
+    rx4   LOS=False  K=nandB  DS=9.7ns  path corpo=4.1  pot.corpo=0.0359  (1250 frame)
+    rx5   LOS=True  K=-1.7dB  DS=6.5ns  path corpo=3.3  pot.corpo=0.0072  (1250 frame)
+    rx6   LOS=False  K=nandB  DS=12.0ns  path corpo=2.8  pot.corpo=0.0447  (1250 frame)
+    rx7   LOS=False  K=nandB  DS=7.8ns  path corpo=5.3  pot.corpo=0.0741  (1250 frame)
+    rx8   LOS=True  K=1.7dB  DS=9.4ns  path corpo=4.2  pot.corpo=0.0210  (1250 frame)
+    rx9   LOS=False  K=nandB  DS=2.8ns  path corpo=4.1  pot.corpo=0.0135  (1250 frame)
+    rx10  LOS=False  K=nandB  DS=2.1ns  path corpo=6.1  pot.corpo=0.0166  (1250 frame)
+    rx11  LOS=True  K=6.5dB  DS=9.5ns  path corpo=3.4  pot.corpo=0.0276  (1250 frame)
+    rx12  LOS=False  K=nandB  DS=3.7ns  path corpo=2.2  pot.corpo=0.0054  (1250 frame)
+    rx13  LOS=False  K=nandB  DS=4.7ns  path corpo=5.4  pot.corpo=0.0183  (1250 frame)
+    rx14  LOS=True  K=0.0dB  DS=9.4ns  path corpo=3.8  pot.corpo=0.0136  (1250 frame)
+    rx15  LOS=False  K=nandB  DS=3.2ns  path corpo=2.1  pot.corpo=0.0009  (1250 frame)
+    rx16  LOS=False  K=nandB  DS=10.8ns  path corpo=5.7  pot.corpo=0.0889  (1250 frame)
+    rx17  LOS=True  K=2.2dB  DS=10.0ns  path corpo=3.4  pot.corpo=0.0117  (1250 frame)
+    rx18  LOS=False  K=nandB  DS=3.6ns  path corpo=2.7  pot.corpo=0.0020  (1250 frame)
+    rx19  LOS=True  K=2.8dB  DS=10.7ns  path corpo=3.0  pot.corpo=0.0140  (1250 frame)
+    rx20  LOS=False  K=nandB  DS=8.4ns  path corpo=2.7  pot.corpo=0.0130  (1250 frame)
+    rx21  LOS=True  K=1.3dB  DS=6.1ns  path corpo=2.6  pot.corpo=0.0041  (1250 frame)
+    rx22  LOS=False  K=nandB  DS=7.4ns  path corpo=2.8  pot.corpo=0.0110  (1250 frame)
+    rx23  LOS=True  K=-0.2dB  DS=4.7ns  path corpo=2.3  pot.corpo=0.0027  (1250 frame)
+    rx24  LOS=True  K=6.8dB  DS=3.5ns  path corpo=3.5  pot.corpo=0.0013  (1250 frame)
+    rx25  LOS=True  K=-0.7dB  DS=6.0ns  path corpo=3.6  pot.corpo=0.0006  (1250 frame)
+    rx26  LOS=True  K=0.8dB  DS=6.4ns  path corpo=3.2  pot.corpo=0.0012  (1250 frame)
+    rx27  LOS=True  K=8.1dB  DS=3.3ns  path corpo=2.4  pot.corpo=0.0058  (1250 frame)
+    rx28  LOS=True  K=3.4dB  DS=3.7ns  path corpo=2.3  pot.corpo=0.0006  (1250 frame)
+    rx29  LOS=True  K=5.4dB  DS=3.8ns  path corpo=1.7  pot.corpo=0.0005  (1250 frame)
+    rx30  LOS=True  K=9.1dB  DS=7.9ns  path corpo=1.9  pot.corpo=0.0015  (1250 frame)
+  -> results/sp_indicator/dataset_pred_cvroom_grid_noris_rndmot/paths.csv
+  completato in 3260s
+
+Fatto.

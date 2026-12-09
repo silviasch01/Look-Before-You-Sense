@@ -1,0 +1,151 @@
+room,predictor,m,regret
+rectangular,ray-traced SSNR (ours),1,0.0000
+rectangular,ray-traced SSNR (ours),2,0.0000
+rectangular,ray-traced SSNR (ours),3,0.0000
+rectangular,ray-traced SSNR (ours),4,0.0000
+rectangular,ray-traced SSNR (ours),5,0.0000
+rectangular,ray-traced SSNR (ours),6,0.0000
+rectangular,ray-traced SSNR (ours),7,0.0000
+rectangular,ray-traced SSNR (ours),8,0.0000
+rectangular,ray-traced SSNR (ours),9,0.0000
+rectangular,ray-traced SSNR (ours),10,0.0000
+rectangular,free-space SSNR,1,13.1429
+rectangular,free-space SSNR,2,11.4286
+rectangular,free-space SSNR,3,11.4286
+rectangular,free-space SSNR,4,6.2857
+rectangular,free-space SSNR,5,5.1429
+rectangular,free-space SSNR,6,5.1429
+rectangular,free-space SSNR,7,1.7143
+rectangular,free-space SSNR,8,1.7143
+rectangular,free-space SSNR,9,1.7143
+rectangular,free-space SSNR,10,1.7143
+rectangular,direct estimate,1,6.8571
+rectangular,direct estimate,2,3.1600
+rectangular,direct estimate,3,0.9657
+rectangular,direct estimate,4,0.5714
+rectangular,direct estimate,5,0.5429
+rectangular,direct estimate,6,0.5114
+rectangular,direct estimate,7,0.4829
+rectangular,direct estimate,8,0.4371
+rectangular,direct estimate,9,0.3971
+rectangular,direct estimate,10,0.3486
+rectangular,link SNR,1,13.1429
+rectangular,link SNR,2,11.4286
+rectangular,link SNR,3,11.4286
+rectangular,link SNR,4,9.7143
+rectangular,link SNR,5,9.7143
+rectangular,link SNR,6,9.7143
+rectangular,link SNR,7,6.2857
+rectangular,link SNR,8,6.2857
+rectangular,link SNR,9,1.7143
+rectangular,link SNR,10,1.7143
+rectangular,random,1,9.8571
+rectangular,random,2,7.1664
+rectangular,random,3,5.7983
+rectangular,random,4,4.9082
+rectangular,random,5,4.2620
+rectangular,random,6,3.7628
+rectangular,random,7,3.3609
+rectangular,random,8,3.0276
+rectangular,random,9,2.7453
+rectangular,random,10,2.5024
+L,ray-traced SSNR (ours),1,4.0000
+L,ray-traced SSNR (ours),2,4.0000
+L,ray-traced SSNR (ours),3,2.8571
+L,ray-traced SSNR (ours),4,2.8571
+L,ray-traced SSNR (ours),5,2.2857
+L,ray-traced SSNR (ours),6,2.2857
+L,ray-traced SSNR (ours),7,1.1429
+L,ray-traced SSNR (ours),8,1.1429
+L,ray-traced SSNR (ours),9,1.1429
+L,ray-traced SSNR (ours),10,1.1429
+L,free-space SSNR,1,5.7143
+L,free-space SSNR,2,5.1429
+L,free-space SSNR,3,5.1429
+L,free-space SSNR,4,2.2857
+L,free-space SSNR,5,2.2857
+L,free-space SSNR,6,1.1429
+L,free-space SSNR,7,1.1429
+L,free-space SSNR,8,1.1429
+L,free-space SSNR,9,1.1429
+L,free-space SSNR,10,1.1429
+L,direct estimate,1,9.0886
+L,direct estimate,2,6.3457
+L,direct estimate,3,5.2371
+L,direct estimate,4,4.5657
+L,direct estimate,5,4.1943
+L,direct estimate,6,4.0000
+L,direct estimate,7,3.3429
+L,direct estimate,8,2.8143
+L,direct estimate,9,2.3800
+L,direct estimate,10,2.1286
+L,link SNR,1,27.4286
+L,link SNR,2,27.4286
+L,link SNR,3,15.4286
+L,link SNR,4,13.1429
+L,link SNR,5,13.1429
+L,link SNR,6,7.4286
+L,link SNR,7,5.1429
+L,link SNR,8,4.5714
+L,link SNR,9,2.8571
+L,link SNR,10,2.8571
+L,random,1,12.2115
+L,random,2,7.8997
+L,random,3,6.0018
+L,random,4,4.9426
+L,random,5,4.2754
+L,random,6,3.8174
+L,random,7,3.4816
+L,random,8,3.2224
+L,random,9,3.0141
+L,random,10,2.8414
+T,ray-traced SSNR (ours),1,6.2857
+T,ray-traced SSNR (ours),2,0.5714
+T,ray-traced SSNR (ours),3,0.5714
+T,ray-traced SSNR (ours),4,0.5714
+T,ray-traced SSNR (ours),5,0.5714
+T,ray-traced SSNR (ours),6,0.5714
+T,ray-traced SSNR (ours),7,0.5714
+T,ray-traced SSNR (ours),8,0.5714
+T,ray-traced SSNR (ours),9,0.5714
+T,ray-traced SSNR (ours),10,0.5714
+T,free-space SSNR,1,0.0000
+T,free-space SSNR,2,0.0000
+T,free-space SSNR,3,0.0000
+T,free-space SSNR,4,0.0000
+T,free-space SSNR,5,0.0000
+T,free-space SSNR,6,0.0000
+T,free-space SSNR,7,0.0000
+T,free-space SSNR,8,0.0000
+T,free-space SSNR,9,0.0000
+T,free-space SSNR,10,0.0000
+T,direct estimate,1,3.3114
+T,direct estimate,2,1.8486
+T,direct estimate,3,0.7657
+T,direct estimate,4,0.2571
+T,direct estimate,5,0.0000
+T,direct estimate,6,0.0000
+T,direct estimate,7,0.0000
+T,direct estimate,8,0.0000
+T,direct estimate,9,0.0000
+T,direct estimate,10,0.0000
+T,link SNR,1,13.4571
+T,link SNR,2,10.4686
+T,link SNR,3,7.4286
+T,link SNR,4,7.4286
+T,link SNR,5,7.4286
+T,link SNR,6,4.0000
+T,link SNR,7,4.0000
+T,link SNR,8,4.0000
+T,link SNR,9,4.0000
+T,link SNR,10,4.0000
+T,random,1,10.2487
+T,random,2,7.2387
+T,random,3,5.9369
+T,random,4,5.1601
+T,random,5,4.6215
+T,random,6,4.2138
+T,random,7,3.8877
+T,random,8,3.6172
+T,random,9,3.3866
+T,random,10,3.1861

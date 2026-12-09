@@ -1,0 +1,360 @@
+{
+ "room_id": "ens_053",
+ "seed": 20261055,
+ "room_try": 0,
+ "furniture_try": 0,
+ "design": {
+  "Lx": 15.090821356379575,
+  "Ly": 4.585841105133392,
+  "Lz": 3.994682262701075,
+  "lambda_furniture": 0.18456952550440522,
+  "hardcore_rh": 0.2640883395409011,
+  "rho_metal": 0.3078336617483213,
+  "cut_fx": 0.3129507538447876,
+  "cut_fy": 0.3776553974577509,
+  "n_partitions_target": 0,
+  "shape_family": "pillars"
+ },
+ "design_block": 2,
+ "n_partitions_target": 0,
+ "generator_version": "ensemble-2.0",
+ "Lx": 15.090821356379575,
+ "Ly": 4.585841105133392,
+ "Lz": 3.994682262701075,
+ "shape_type": "pillars+0part",
+ "aspect_ratio": 3.290742311042331,
+ "design_row": 18,
+ "shape_family": "pillars",
+ "shape_realized": "pillars",
+ "corner_blocks": [],
+ "pillars": [
+  {
+   "x": -4.164076898660676,
+   "y": 0.029921307296487454,
+   "side": 0.5387625855932426,
+   "rect": [
+    -4.433458191457298,
+    -3.894695605864055,
+    -0.23945998550013387,
+    0.2993026000931088
+   ],
+   "material": "concrete"
+  }
+ ],
+ "free_rects": [
+  [
+   -7.545410678189787,
+   7.545410678189787,
+   -2.292920552566696,
+   2.292920552566696
+  ]
+ ],
+ "free_area": 69.20410888631031,
+ "free_area_frac": 1.0,
+ "cut_frac": [],
+ "perimeter": 39.35332492302593,
+ "partitions": [],
+ "cells": [
+  [
+   -7.545410678189787,
+   7.545410678189787,
+   -2.292920552566696,
+   2.292920552566696
+  ]
+ ],
+ "activity_cell": [
+  -7.545410678189787,
+  7.545410678189787,
+  -2.292920552566696,
+  2.292920552566696
+ ],
+ "materials": {
+  "wall": "concrete",
+  "floor": "wood",
+  "ceiling": "ceiling_board"
+ },
+ "lambda_furniture": 0.18456952550440522,
+ "hardcore_rh": 0.2640883395409011,
+ "rho_metal": 0.3078336617483213,
+ "n_furniture_parent": 14,
+ "n_furniture_after_hardcore": 11,
+ "n_furniture": 10,
+ "furniture": [
+  {
+   "type": "chair",
+   "mesh": "open_space_room/meshes/sedia_r1.ply",
+   "x": -1.5296957942258498,
+   "y": 0.5143755525059821,
+   "theta": 180.0,
+   "fx": 0.39999985694885254,
+   "fy": 0.40000009536743164,
+   "h": 0.8999999761581421,
+   "material": "wood",
+   "native_center": [
+    -2.649999976158142,
+    2.75
+   ],
+   "cell": 0
+  },
+  {
+   "type": "desk",
+   "mesh": "rectroom_furnished_sim/meshes/scrivania_g1.ply",
+   "x": -7.012348077671802,
+   "y": 0.14865124956057962,
+   "theta": 270.0,
+   "fx": 1.0000000596046448,
+   "fy": 0.5999999046325684,
+   "h": 0.800000011920929,
+   "material": "wood",
+   "native_center": [
+    -3.700000047683716,
+    -1.2000000178813934
+   ],
+   "cell": 0
+  },
+  {
+   "type": "drawer",
+   "mesh": "cross_validation_room_activity/meshes/cassettiera_mid.ply",
+   "x": 5.605842156772791,
+   "y": 2.06292062409227,
+   "theta": 270.0,
+   "fx": 1.0,
+   "fy": 0.39999985694885254,
+   "h": 1.2000000476837158,
+   "material": "chipboard",
+   "native_center": [
+    3.100000023841858,
+    0.0
+   ],
+   "cell": 0
+  },
+  {
+   "type": "chair",
+   "mesh": "open_space_room/meshes/sedia_r1.ply",
+   "x": 2.243973368935893,
+   "y": -1.0758777556994716,
+   "theta": 90.0,
+   "fx": 0.40000009536743164,
+   "fy": 0.39999985694885254,
+   "h": 0.8999999761581421,
+   "material": "metal",
+   "native_center": [
+    -2.649999976158142,
+    2.75
+   ],
+   "cell": 0
+  },
+  {
+   "type": "desk",
+   "mesh": "rectroom_furnished_sim/meshes/scrivania_g1.ply",
+   "x": 2.629655208545806,
+   "y": 1.962920600250412,
+   "theta": 270.0,
+   "fx": 1.0000000596046448,
+   "fy": 0.5999999046325684,
+   "h": 0.800000011920929,
+   "material": "wood",
+   "native_center": [
+    -3.700000047683716,
+    -1.2000000178813934
+   ],
+   "cell": 0
+  },
+  {
+   "type": "planter",
+   "mesh": "open_space_room/meshes/fioriera_1.ply",
+   "x": 4.380531478946381,
+   "y": 2.06292062409227,
+   "theta": 0.0,
+   "fx": 0.3999999985098839,
+   "fy": 0.39999985694885254,
+   "h": 0.8999999761581421,
+   "material": "metal",
+   "native_center": [
+    0.30000000074505806,
+    -3.100000023841858
+   ],
+   "cell": 0
+  },
+  {
+   "type": "shelf",
+   "mesh": "cross_validation_room_activity/meshes/scaffale_s1.ply",
+   "x": -4.355081595583318,
+   "y": -2.0629205048829804,
+   "theta": 90.0,
+   "fx": 0.9999999403953552,
+   "fy": 0.40000009536743164,
+   "h": 2.200000047683716,
+   "material": "chipboard",
+   "native_center": [
+    -7.1000001430511475,
+    -0.7999999821186066
+   ],
+   "cell": 0
+  },
+  {
+   "type": "chair",
+   "mesh": "open_space_room/meshes/sedia_r1.ply",
+   "x": 5.762657654314199,
+   "y": -1.737796223814706,
+   "theta": 0.0,
+   "fx": 0.39999985694885254,
+   "fy": 0.40000009536743164,
+   "h": 0.8999999761581421,
+   "material": "metal",
+   "native_center": [
+    -2.649999976158142,
+    2.75
+   ],
+   "cell": 0
+  },
+  {
+   "type": "chair",
+   "mesh": "open_space_room/meshes/sedia_r1.ply",
+   "x": -2.7028584244050498,
+   "y": 0.9566862116866188,
+   "theta": 180.0,
+   "fx": 0.39999985694885254,
+   "fy": 0.40000009536743164,
+   "h": 0.8999999761581421,
+   "material": "metal",
+   "native_center": [
+    -2.649999976158142,
+    2.75
+   ],
+   "cell": 0
+  },
+  {
+   "type": "desk",
+   "mesh": "rectroom_furnished_sim/meshes/scrivania_g1.ply",
+   "x": -7.215410725873503,
+   "y": -1.5904121204809456,
+   "theta": 180.0,
+   "fx": 0.5999999046325684,
+   "fy": 1.0000000596046448,
+   "h": 0.800000011920929,
+   "material": "wood",
+   "native_center": [
+    -3.700000047683716,
+    -1.2000000178813934
+   ],
+   "cell": 0
+  }
+ ],
+ "tx": [
+  -5.427937589745279,
+  -2.142920552566696,
+  2.117242386432135
+ ],
+ "tx_wall": "S",
+ "ris": [
+  7.395410678189787,
+  -0.030933515201623685,
+  1.5
+ ],
+ "ris_wall": "E",
+ "rx": [
+  [
+   -3.5861657679286782,
+   -0.2993533122491414,
+   1.0
+  ],
+  [
+   -5.081223126297331,
+   0.2626266225997598,
+   1.0
+  ],
+  [
+   -2.5034229315205243,
+   1.5997743144720133,
+   1.0
+  ],
+  [
+   6.213184568357617,
+   0.5981582632662428,
+   1.0
+  ]
+ ],
+ "zones": {
+  "x_zones": [
+   [
+    -6.945410678189788,
+    6.945410678189788
+   ]
+  ],
+  "fall_x_zones": [
+   [
+    -6.245410678189788,
+    6.245410678189788
+   ]
+  ],
+  "y_range": [
+   -1.792920552566696,
+   1.792920552566696
+  ],
+  "walk_y_start": [
+   -1.792920552566696,
+   -0.4
+  ],
+  "walk_y_end": [
+   0.4,
+   1.792920552566696
+  ],
+  "fall_y_range": [
+   -1.192920552566696,
+   1.192920552566696
+  ]
+ },
+ "scene": {
+  "default": "scenes/generated/ens_053/ens_053_activity.xml",
+  "IDLE": "scenes/generated/ens_053/ens_053.xml"
+ },
+ "validation": {
+  "accettazione_WALK": 0.446,
+  "accettazione_RUN": 0.45,
+  "accettazione_JUMP": 0.725,
+  "accettazione_FALL": 0.676,
+  "accettazione_STAND": 0.758,
+  "n_ostacoli": 11,
+  "n_blocchi": 0,
+  "n_pilastri": 1,
+  "free_area_frac": 1.0
+ },
+ "rejections": {
+  "cella_attivita": 0,
+  "antenne": 0,
+  "arredo": 0,
+  "tramezzi_ridotti": 0,
+  "tagli": 0,
+  "tagli_ridotti": 0,
+  "pilastri_ridotti": 0
+ },
+ "furniture_dim_mean": 0.70000004991889,
+ "furniture_dim_std": 0.29999997392297106,
+ "furniture_density_realized": 0.14450009054271865,
+ "material_fractions": {
+  "ceiling_board": 0.2063,
+  "chipboard": 0.0332,
+  "concrete": 0.4943,
+  "metal": 0.021,
+  "wood": 0.2452
+ },
+ "tx_orient": null,
+ "tx_pattern": "dipole",
+ "tx_polarization": "V",
+ "rx_pattern": "dipole",
+ "f_c": 1970000000.0,
+ "N_SC": 1272,
+ "subcarrier_spacing": 15000.0,
+ "BW": 19080000.0,
+ "ref_signal": "CSI-RS (106 pilot su 1272 SC)",
+ "SNR_nominal_dB": 18.0,
+ "rt_max_depth": 10,
+ "rt_specular": true,
+ "rt_diffuse": true,
+ "rt_refraction": true,
+ "rt_diffraction": false,
+ "n_steps": 40,
+ "n_samples_per_activity": 50,
+ "sionna_version": "2.0.0"
+}

@@ -1,0 +1,16 @@
+item,gpu_h,cpu_h
+once: ray tracing of the 60 calibration rooms (4 positions x t(25)/J),65.667,4.541
+once: ray tracing of the held-out positions (20 + 39 dense),16.143,1.228
+"once: indicator (stage A on CPU, stage G on GPU)",0.014,0.704
+once: training of the 6 fold classifiers and of f_G (wall time),30.496,0.000
+once: evaluation of the folds on their held-out rooms,3.236,0.000
+once: evaluation of f_G and fold 0 on the 59 held-out positions,0.916,0.000
+once: total,116.471,6.472
+"per room, room-specific classifier: full twin (71 pos x t(25)/J)",19.426,0.000
+"per room, room-specific classifier: npz",0.000,1.617
+"per room, room-specific classifier: training + test",2.751,0.000
+"per room, room-specific classifier: total",22.177,1.617
+"per room, full twin + classification with f_G: total",20.025,1.617
+"per room, this work: reduced twin (71 pos x t(3)/J)",2.794,0.000
+break-even [rooms] vs room-specific classifier,6.009,
+break-even [rooms] vs full twin + classification,6.759,

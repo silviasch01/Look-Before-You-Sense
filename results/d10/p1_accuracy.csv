@@ -1,0 +1,11 @@
+room,role,trained_in,model,grid,n_positions,n_windows,acc,ci_lo,ci_hi,ci_block_lo,ci_block_hi,n_blocks,recall_FALL,recall_IDLE,recall_JUMP,recall_RUN,recall_STAND,recall_WALK
+L,f_0,rectangular room,rectroom_g10,pred_lroom_d10test,56,9800,78.2551,75.9589,80.6941,74.5561,81.8572,18,83.0714,99.8214,81.3571,50.2143,87.7857,45.7143
+L,f_G,generated rooms,ens_allw_g10,pred_lroom_d10test,56,9800,84.3776,82.2449,86.3163,81.3222,87.2597,18,90.2857,99.8929,83.1429,67.5000,84.8571,65.0714
+L,f_E*,L-shaped room,lroom_d10,pred_lroom_d10test,56,9800,87.3980,85.4890,89.1941,84.7856,89.7637,18,88.8571,100.0000,82.2857,76.2143,86.4286,78.0000
+T,f_0,rectangular room,rectroom_g10,pred_troom_d10test,54,9450,80.4127,78.3175,82.3492,77.6461,83.2587,20,81.1852,98.2963,74.6667,66.5926,92.9630,50.8889
+T,f_G,generated rooms,ens_allw_g10,pred_troom_d10test,54,9450,85.3545,84.0844,86.6138,83.7818,87.0259,20,90.5185,99.9630,79.2593,69.7778,88.8148,69.1852
+T,f_E*,T-shaped room,troom_d10,pred_troom_d10test,54,9450,88.1164,86.5079,89.5452,86.4952,90.0482,20,89.4074,100.0000,82.4444,81.7778,88.0741,75.1111
+rectangular,f_0,L-shaped room,lroom_d10,pred_rectroom_d10test,24,4200,78.6429,76.6190,80.6435,75.8570,81.3608,10,89.0000,100.0000,72.5000,38.6667,76.1667,74.1667
+rectangular,f_0,T-shaped room,troom_d10,pred_rectroom_d10test,24,4200,80.5952,78.1905,82.7857,77.2378,83.5001,10,92.1667,100.0000,75.3333,56.1667,67.5000,73.0000
+rectangular,f_G,generated rooms,ens_allw_g10,pred_rectroom_d10test,24,4200,85.3571,83.4286,87.3101,83.1540,87.9018,10,92.8333,100.0000,74.5000,67.6667,78.8333,83.6667
+rectangular,f_E*,rectangular room,rectroom_g10,pred_rectroom_d10test,24,4200,85.3333,82.6905,87.8810,81.5749,88.9527,10,92.1667,100.0000,75.6667,69.3333,77.8333,82.3333

@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the paper below."
+title: "Know Where to Look: Digital Twins Predict 5G CSI Sensing Accuracy Before Deployment"
+type: software
+authors:
+  - family-names: Schilleci
+    given-names: Silvia
+year: 2026
+preferred-citation:
+  type: article
+  title: "Know Where to Look: Digital Twins Predict 5G CSI Sensing Accuracy Before Deployment"
+  authors:
+    - family-names: Schilleci
+      given-names: Silvia
+  journal: "IEEE Internet of Things Journal (submitted)"
+  year: 2026

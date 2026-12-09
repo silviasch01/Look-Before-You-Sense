@@ -1,0 +1,47 @@
+{
+ "prediction": "nominal reduced twin (k = 3), law + delta",
+ "cells": {
+  "nominal cell": {
+   "cell": "nominal cell",
+   "bias": -2.8101135503728107,
+   "rmse": 6.24111076863798,
+   "rmse0": 5.572676687232095,
+   "within10": 93.7007874015748,
+   "spearman": 0.7288049896964433,
+   "spearman_lo": 0.6208975962404524,
+   "spearman_hi": 0.812250567514451,
+   "regret_10": 2.2379652969139556,
+   "regret_10_random": 9.370116489197315,
+   "x0": -5.5,
+   "x1": -2.0,
+   "y0": -3.0,
+   "y1": -0.2,
+   "centre_dist_m": 0.0,
+   "n": 127,
+   "ref_mean": 84.35995500562427,
+   "spearman_ref_vs_nominal": 1.0,
+   "ref_shift_pts": 0.0
+  },
+  "shifted by 1.2 m": {
+   "cell": "shifted by 1.2 m",
+   "bias": -3.251058432262574,
+   "rmse": 6.503119186708917,
+   "rmse0": 5.632155735289645,
+   "within10": 88.9763779527559,
+   "spearman": 0.6656428678769386,
+   "spearman_lo": 0.5512291359247458,
+   "spearman_hi": 0.7585834880125519,
+   "regret_10": 2.8216558796035116,
+   "regret_10_random": 9.708055717600175,
+   "x0": -5.5,
+   "x1": -2.0,
+   "y0": -1.8,
+   "y1": 1.0,
+   "centre_dist_m": 1.2000000000000002,
+   "n": 127,
+   "ref_mean": 84.80089988751406,
+   "spearman_ref_vs_nominal": 0.8042246748180347,
+   "ref_shift_pts": 0.4409448818897638
+  }
+ }
+}

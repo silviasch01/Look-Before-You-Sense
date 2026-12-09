@@ -1,0 +1,451 @@
+room,predictor,session_windows,m,regret
+rectangular,ray-traced SSNR (ours),175,1,0.0000
+rectangular,ray-traced SSNR (ours),175,2,0.3291
+rectangular,ray-traced SSNR (ours),175,3,0.3397
+rectangular,ray-traced SSNR (ours),175,4,0.3821
+rectangular,ray-traced SSNR (ours),175,5,0.4157
+rectangular,ray-traced SSNR (ours),175,6,0.4194
+rectangular,ray-traced SSNR (ours),175,7,0.5337
+rectangular,ray-traced SSNR (ours),175,8,0.6307
+rectangular,ray-traced SSNR (ours),175,9,0.6307
+rectangular,ray-traced SSNR (ours),175,10,0.6320
+rectangular,free-space SSNR,175,1,13.1429
+rectangular,free-space SSNR,175,2,12.0487
+rectangular,free-space SSNR,175,3,11.7911
+rectangular,free-space SSNR,175,4,7.1733
+rectangular,free-space SSNR,175,5,5.7924
+rectangular,free-space SSNR,175,6,5.8513
+rectangular,free-space SSNR,175,7,2.4686
+rectangular,free-space SSNR,175,8,2.4764
+rectangular,free-space SSNR,175,9,2.4764
+rectangular,free-space SSNR,175,10,2.4817
+rectangular,direct estimate,175,1,6.8571
+rectangular,direct estimate,175,2,0.6626
+rectangular,direct estimate,175,3,0.9317
+rectangular,direct estimate,175,4,0.9317
+rectangular,direct estimate,175,5,0.9317
+rectangular,direct estimate,175,6,0.9864
+rectangular,direct estimate,175,7,1.0079
+rectangular,direct estimate,175,8,1.1610
+rectangular,direct estimate,175,9,1.1889
+rectangular,direct estimate,175,10,1.2276
+rectangular,link SNR,175,1,13.1429
+rectangular,link SNR,175,2,12.0487
+rectangular,link SNR,175,3,12.2519
+rectangular,link SNR,175,4,10.8809
+rectangular,link SNR,175,5,10.6416
+rectangular,link SNR,175,6,10.7157
+rectangular,link SNR,175,7,7.7030
+rectangular,link SNR,175,8,6.9627
+rectangular,link SNR,175,9,2.2420
+rectangular,link SNR,175,10,2.3959
+rectangular,random,175,1,9.7719
+rectangular,random,175,2,7.3676
+rectangular,random,175,3,6.1577
+rectangular,random,175,4,5.3644
+rectangular,random,175,5,4.8033
+rectangular,random,175,6,4.2909
+rectangular,random,175,7,3.8996
+rectangular,random,175,8,3.5466
+rectangular,random,175,9,3.2764
+rectangular,random,175,10,3.0387
+rectangular,ray-traced SSNR (ours),70,1,0.0000
+rectangular,ray-traced SSNR (ours),70,2,0.4521
+rectangular,ray-traced SSNR (ours),70,3,0.5529
+rectangular,ray-traced SSNR (ours),70,4,0.7247
+rectangular,ray-traced SSNR (ours),70,5,0.6726
+rectangular,ray-traced SSNR (ours),70,6,0.7153
+rectangular,ray-traced SSNR (ours),70,7,0.8240
+rectangular,ray-traced SSNR (ours),70,8,0.8947
+rectangular,ray-traced SSNR (ours),70,9,0.8983
+rectangular,ray-traced SSNR (ours),70,10,0.9141
+rectangular,free-space SSNR,70,1,13.1429
+rectangular,free-space SSNR,70,2,12.1524
+rectangular,free-space SSNR,70,3,11.8910
+rectangular,free-space SSNR,70,4,8.3480
+rectangular,free-space SSNR,70,5,6.6509
+rectangular,free-space SSNR,70,6,6.4791
+rectangular,free-space SSNR,70,7,3.6736
+rectangular,free-space SSNR,70,8,3.7136
+rectangular,free-space SSNR,70,9,3.7253
+rectangular,free-space SSNR,70,10,3.7626
+rectangular,direct estimate,70,1,6.8571
+rectangular,direct estimate,70,2,1.2503
+rectangular,direct estimate,70,3,1.2686
+rectangular,direct estimate,70,4,1.2717
+rectangular,direct estimate,70,5,1.3137
+rectangular,direct estimate,70,6,1.3137
+rectangular,direct estimate,70,7,1.4024
+rectangular,direct estimate,70,8,1.4306
+rectangular,direct estimate,70,9,1.4306
+rectangular,direct estimate,70,10,1.4836
+rectangular,link SNR,70,1,13.1429
+rectangular,link SNR,70,2,12.1524
+rectangular,link SNR,70,3,12.3483
+rectangular,link SNR,70,4,11.3159
+rectangular,link SNR,70,5,11.0413
+rectangular,link SNR,70,6,11.0606
+rectangular,link SNR,70,7,8.9130
+rectangular,link SNR,70,8,7.9903
+rectangular,link SNR,70,9,3.7724
+rectangular,link SNR,70,10,3.7729
+rectangular,random,70,1,9.7693
+rectangular,random,70,2,7.6323
+rectangular,random,70,3,6.5323
+rectangular,random,70,4,5.8846
+rectangular,random,70,5,5.3956
+rectangular,random,70,6,5.0199
+rectangular,random,70,7,4.6693
+rectangular,random,70,8,4.3839
+rectangular,random,70,9,4.1540
+rectangular,random,70,10,3.9293
+rectangular,ray-traced SSNR (ours),35,1,0.0000
+rectangular,ray-traced SSNR (ours),35,2,0.4547
+rectangular,ray-traced SSNR (ours),35,3,0.7069
+rectangular,ray-traced SSNR (ours),35,4,0.9276
+rectangular,ray-traced SSNR (ours),35,5,0.8506
+rectangular,ray-traced SSNR (ours),35,6,0.9499
+rectangular,ray-traced SSNR (ours),35,7,1.0129
+rectangular,ray-traced SSNR (ours),35,8,1.0724
+rectangular,ray-traced SSNR (ours),35,9,1.0906
+rectangular,ray-traced SSNR (ours),35,10,1.1403
+rectangular,free-space SSNR,35,1,13.1429
+rectangular,free-space SSNR,35,2,12.2651
+rectangular,free-space SSNR,35,3,11.9831
+rectangular,free-space SSNR,35,4,9.2990
+rectangular,free-space SSNR,35,5,7.6989
+rectangular,free-space SSNR,35,6,7.3416
+rectangular,free-space SSNR,35,7,5.0213
+rectangular,free-space SSNR,35,8,5.0944
+rectangular,free-space SSNR,35,9,5.1144
+rectangular,free-space SSNR,35,10,5.1817
+rectangular,direct estimate,35,1,6.8571
+rectangular,direct estimate,35,2,7.8283
+rectangular,direct estimate,35,3,3.3797
+rectangular,direct estimate,35,4,1.9747
+rectangular,direct estimate,35,5,1.8027
+rectangular,direct estimate,35,6,1.8544
+rectangular,direct estimate,35,7,1.9453
+rectangular,direct estimate,35,8,2.0481
+rectangular,direct estimate,35,9,2.1306
+rectangular,direct estimate,35,10,2.2109
+rectangular,link SNR,35,1,13.1429
+rectangular,link SNR,35,2,12.2651
+rectangular,link SNR,35,3,12.4391
+rectangular,link SNR,35,4,11.6129
+rectangular,link SNR,35,5,11.3263
+rectangular,link SNR,35,6,11.3107
+rectangular,link SNR,35,7,9.7504
+rectangular,link SNR,35,8,8.9429
+rectangular,link SNR,35,9,5.7431
+rectangular,link SNR,35,10,5.5237
+rectangular,random,35,1,9.8426
+rectangular,random,35,2,8.0750
+rectangular,random,35,3,7.1627
+rectangular,random,35,4,6.4940
+rectangular,random,35,5,6.0491
+rectangular,random,35,6,5.6697
+rectangular,random,35,7,5.4464
+rectangular,random,35,8,5.2171
+rectangular,random,35,9,5.0504
+rectangular,random,35,10,4.8721
+L,ray-traced SSNR (ours),175,1,4.0000
+L,ray-traced SSNR (ours),175,2,4.3557
+L,ray-traced SSNR (ours),175,3,3.4034
+L,ray-traced SSNR (ours),175,4,3.3747
+L,ray-traced SSNR (ours),175,5,2.9421
+L,ray-traced SSNR (ours),175,6,3.0046
+L,ray-traced SSNR (ours),175,7,2.1456
+L,ray-traced SSNR (ours),175,8,2.1797
+L,ray-traced SSNR (ours),175,9,2.2194
+L,ray-traced SSNR (ours),175,10,2.2230
+L,free-space SSNR,175,1,5.7143
+L,free-space SSNR,175,2,5.4053
+L,free-space SSNR,175,3,5.6251
+L,free-space SSNR,175,4,3.0909
+L,free-space SSNR,175,5,2.6253
+L,free-space SSNR,175,6,1.8386
+L,free-space SSNR,175,7,1.8736
+L,free-space SSNR,175,8,1.8736
+L,free-space SSNR,175,9,1.9097
+L,free-space SSNR,175,10,1.9614
+L,direct estimate,175,1,5.1429
+L,direct estimate,175,2,5.4354
+L,direct estimate,175,3,5.4513
+L,direct estimate,175,4,5.4770
+L,direct estimate,175,5,4.5074
+L,direct estimate,175,6,4.5839
+L,direct estimate,175,7,4.6306
+L,direct estimate,175,8,4.7467
+L,direct estimate,175,9,3.2113
+L,direct estimate,175,10,3.2764
+L,link SNR,175,1,27.4286
+L,link SNR,175,2,27.4286
+L,link SNR,175,3,15.4706
+L,link SNR,175,4,13.8179
+L,link SNR,175,5,14.0606
+L,link SNR,175,6,7.9266
+L,link SNR,175,7,5.7594
+L,link SNR,175,8,5.1001
+L,link SNR,175,9,3.7277
+L,link SNR,175,10,3.7320
+L,random,175,1,12.2259
+L,random,175,2,8.0657
+L,random,175,3,6.3244
+L,random,175,4,5.3106
+L,random,175,5,4.7217
+L,random,175,6,4.3076
+L,random,175,7,3.9861
+L,random,175,8,3.7594
+L,random,175,9,3.5809
+L,random,175,10,3.4400
+L,ray-traced SSNR (ours),70,1,4.0000
+L,ray-traced SSNR (ours),70,2,4.5921
+L,ray-traced SSNR (ours),70,3,3.7123
+L,ray-traced SSNR (ours),70,4,3.6026
+L,ray-traced SSNR (ours),70,5,3.2220
+L,ray-traced SSNR (ours),70,6,3.2720
+L,ray-traced SSNR (ours),70,7,2.6309
+L,ray-traced SSNR (ours),70,8,2.6786
+L,ray-traced SSNR (ours),70,9,2.7280
+L,ray-traced SSNR (ours),70,10,2.7489
+L,free-space SSNR,70,1,5.7143
+L,free-space SSNR,70,2,5.4314
+L,free-space SSNR,70,3,5.6704
+L,free-space SSNR,70,4,3.8664
+L,free-space SSNR,70,5,3.2663
+L,free-space SSNR,70,6,2.4307
+L,free-space SSNR,70,7,2.4963
+L,free-space SSNR,70,8,2.5056
+L,free-space SSNR,70,9,2.4250
+L,free-space SSNR,70,10,2.4549
+L,direct estimate,70,1,13.1429
+L,direct estimate,70,2,8.9681
+L,direct estimate,70,3,5.1031
+L,direct estimate,70,4,4.9203
+L,direct estimate,70,5,5.0596
+L,direct estimate,70,6,5.0766
+L,direct estimate,70,7,5.0120
+L,direct estimate,70,8,5.0243
+L,direct estimate,70,9,5.0424
+L,direct estimate,70,10,3.8329
+L,link SNR,70,1,27.4286
+L,link SNR,70,2,27.4286
+L,link SNR,70,3,16.1006
+L,link SNR,70,4,14.1351
+L,link SNR,70,5,14.3281
+L,link SNR,70,6,9.2733
+L,link SNR,70,7,6.5266
+L,link SNR,70,8,5.5886
+L,link SNR,70,9,4.3851
+L,link SNR,70,10,4.4507
+L,random,70,1,12.1773
+L,random,70,2,8.3264
+L,random,70,3,6.5887
+L,random,70,4,5.5834
+L,random,70,5,4.9904
+L,random,70,6,4.6261
+L,random,70,7,4.3623
+L,random,70,8,4.1843
+L,random,70,9,4.0451
+L,random,70,10,3.9296
+L,ray-traced SSNR (ours),35,1,4.0000
+L,ray-traced SSNR (ours),35,2,4.6779
+L,ray-traced SSNR (ours),35,3,3.9880
+L,ray-traced SSNR (ours),35,4,3.8389
+L,ray-traced SSNR (ours),35,5,3.4837
+L,ray-traced SSNR (ours),35,6,3.5057
+L,ray-traced SSNR (ours),35,7,3.0593
+L,ray-traced SSNR (ours),35,8,3.0964
+L,ray-traced SSNR (ours),35,9,3.1160
+L,ray-traced SSNR (ours),35,10,3.1530
+L,free-space SSNR,35,1,5.7143
+L,free-space SSNR,35,2,5.4556
+L,free-space SSNR,35,3,5.7054
+L,free-space SSNR,35,4,4.3716
+L,free-space SSNR,35,5,3.7819
+L,free-space SSNR,35,6,3.1026
+L,free-space SSNR,35,7,3.1170
+L,free-space SSNR,35,8,3.1423
+L,free-space SSNR,35,9,3.0031
+L,free-space SSNR,35,10,2.9904
+L,direct estimate,35,1,8.0000
+L,direct estimate,35,2,8.9543
+L,direct estimate,35,3,5.8429
+L,direct estimate,35,4,5.4416
+L,direct estimate,35,5,5.5406
+L,direct estimate,35,6,5.6701
+L,direct estimate,35,7,4.9801
+L,direct estimate,35,8,4.2533
+L,direct estimate,35,9,4.3517
+L,direct estimate,35,10,4.3893
+L,link SNR,35,1,27.4286
+L,link SNR,35,2,27.4286
+L,link SNR,35,3,17.6156
+L,link SNR,35,4,14.8216
+L,link SNR,35,5,14.7930
+L,link SNR,35,6,10.5081
+L,link SNR,35,7,7.6501
+L,link SNR,35,8,6.4317
+L,link SNR,35,9,5.1393
+L,link SNR,35,10,5.1901
+L,random,35,1,12.0016
+L,random,35,2,8.6007
+L,random,35,3,7.0690
+L,random,35,4,6.3023
+L,random,35,5,5.7306
+L,random,35,6,5.3613
+L,random,35,7,5.0817
+L,random,35,8,4.8766
+L,random,35,9,4.7200
+L,random,35,10,4.5854
+T,ray-traced SSNR (ours),175,1,6.2857
+T,ray-traced SSNR (ours),175,2,0.6286
+T,ray-traced SSNR (ours),175,3,0.6286
+T,ray-traced SSNR (ours),175,4,0.7941
+T,ray-traced SSNR (ours),175,5,0.7941
+T,ray-traced SSNR (ours),175,6,0.7941
+T,ray-traced SSNR (ours),175,7,0.9700
+T,ray-traced SSNR (ours),175,8,0.9700
+T,ray-traced SSNR (ours),175,9,0.9959
+T,ray-traced SSNR (ours),175,10,1.0311
+T,free-space SSNR,175,1,0.0000
+T,free-space SSNR,175,2,0.0926
+T,free-space SSNR,175,3,0.0926
+T,free-space SSNR,175,4,0.1183
+T,free-space SSNR,175,5,0.1183
+T,free-space SSNR,175,6,0.2363
+T,free-space SSNR,175,7,0.2913
+T,free-space SSNR,175,8,0.2913
+T,free-space SSNR,175,9,0.2913
+T,free-space SSNR,175,10,0.2930
+T,direct estimate,175,1,6.2857
+T,direct estimate,175,2,0.0534
+T,direct estimate,175,3,0.3320
+T,direct estimate,175,4,0.4059
+T,direct estimate,175,5,0.4216
+T,direct estimate,175,6,0.4216
+T,direct estimate,175,7,0.4234
+T,direct estimate,175,8,0.4964
+T,direct estimate,175,9,0.4964
+T,direct estimate,175,10,0.4713
+T,link SNR,175,1,16.5714
+T,link SNR,175,2,15.9043
+T,link SNR,175,3,7.6211
+T,link SNR,175,4,7.6211
+T,link SNR,175,5,7.7353
+T,link SNR,175,6,4.5776
+T,link SNR,175,7,4.5776
+T,link SNR,175,8,4.5776
+T,link SNR,175,9,4.5031
+T,link SNR,175,10,4.6434
+T,random,175,1,10.1841
+T,random,175,2,7.4469
+T,random,175,3,6.2979
+T,random,175,4,5.6280
+T,random,175,5,5.1800
+T,random,175,6,4.7843
+T,random,175,7,4.5200
+T,random,175,8,4.2757
+T,random,175,9,4.0807
+T,random,175,10,3.8991
+T,ray-traced SSNR (ours),70,1,6.2857
+T,ray-traced SSNR (ours),70,2,1.0571
+T,ray-traced SSNR (ours),70,3,1.1244
+T,ray-traced SSNR (ours),70,4,1.4687
+T,ray-traced SSNR (ours),70,5,1.4780
+T,ray-traced SSNR (ours),70,6,1.5354
+T,ray-traced SSNR (ours),70,7,1.7460
+T,ray-traced SSNR (ours),70,8,1.7667
+T,ray-traced SSNR (ours),70,9,1.8807
+T,ray-traced SSNR (ours),70,10,1.9699
+T,free-space SSNR,70,1,0.0000
+T,free-space SSNR,70,2,0.4256
+T,free-space SSNR,70,3,0.4919
+T,free-space SSNR,70,4,0.6390
+T,free-space SSNR,70,5,0.6807
+T,free-space SSNR,70,6,0.5767
+T,free-space SSNR,70,7,0.7211
+T,free-space SSNR,70,8,0.7369
+T,free-space SSNR,70,9,0.7369
+T,free-space SSNR,70,10,0.7696
+T,direct estimate,70,1,4.5714
+T,direct estimate,70,2,4.7991
+T,direct estimate,70,3,1.2530
+T,direct estimate,70,4,1.0863
+T,direct estimate,70,5,1.1274
+T,direct estimate,70,6,1.1524
+T,direct estimate,70,7,1.1921
+T,direct estimate,70,8,1.2651
+T,direct estimate,70,9,1.3443
+T,direct estimate,70,10,1.3523
+T,link SNR,70,1,7.4286
+T,link SNR,70,2,7.7394
+T,link SNR,70,3,8.1111
+T,link SNR,70,4,8.1566
+T,link SNR,70,5,8.5219
+T,link SNR,70,6,5.2286
+T,link SNR,70,7,5.2327
+T,link SNR,70,8,5.2370
+T,link SNR,70,9,4.8496
+T,link SNR,70,10,4.9261
+T,random,70,1,10.3160
+T,random,70,2,7.8191
+T,random,70,3,6.6997
+T,random,70,4,6.0650
+T,random,70,5,5.6314
+T,random,70,6,5.3521
+T,random,70,7,5.1053
+T,random,70,8,4.9327
+T,random,70,9,4.7616
+T,random,70,10,4.6274
+T,ray-traced SSNR (ours),35,1,6.2857
+T,ray-traced SSNR (ours),35,2,1.7343
+T,ray-traced SSNR (ours),35,3,1.9330
+T,ray-traced SSNR (ours),35,4,2.1509
+T,ray-traced SSNR (ours),35,5,2.1810
+T,ray-traced SSNR (ours),35,6,2.3060
+T,ray-traced SSNR (ours),35,7,2.3844
+T,ray-traced SSNR (ours),35,8,2.4546
+T,ray-traced SSNR (ours),35,9,2.5617
+T,ray-traced SSNR (ours),35,10,2.6586
+T,free-space SSNR,35,1,0.0000
+T,free-space SSNR,35,2,0.6570
+T,free-space SSNR,35,3,0.8699
+T,free-space SSNR,35,4,1.1731
+T,free-space SSNR,35,5,1.2893
+T,free-space SSNR,35,6,1.0184
+T,free-space SSNR,35,7,1.1833
+T,free-space SSNR,35,8,1.2771
+T,free-space SSNR,35,9,1.2997
+T,free-space SSNR,35,10,1.3851
+T,direct estimate,35,1,0.0000
+T,direct estimate,35,2,0.3583
+T,direct estimate,35,3,0.6469
+T,direct estimate,35,4,0.8031
+T,direct estimate,35,5,1.0011
+T,direct estimate,35,6,1.1327
+T,direct estimate,35,7,1.0473
+T,direct estimate,35,8,1.0631
+T,direct estimate,35,9,1.1449
+T,direct estimate,35,10,1.1810
+T,link SNR,35,1,16.5714
+T,link SNR,35,2,16.0314
+T,link SNR,35,3,9.9417
+T,link SNR,35,4,10.0809
+T,link SNR,35,5,10.3514
+T,link SNR,35,6,6.4309
+T,link SNR,35,7,6.4676
+T,link SNR,35,8,6.5107
+T,link SNR,35,9,5.6456
+T,link SNR,35,10,5.5176
+T,random,35,1,10.1550
+T,random,35,2,8.0114
+T,random,35,3,7.1530
+T,random,35,4,6.6431
+T,random,35,5,6.2773
+T,random,35,6,5.9737
+T,random,35,7,5.7751
+T,random,35,8,5.5936
+T,random,35,9,5.4560
+T,random,35,10,5.3080

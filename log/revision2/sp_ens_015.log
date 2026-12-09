@@ -1,0 +1,21 @@
+
+=== Stadio A — energie e S(p)
+  carico dataset_har_activity.npz ...
+    X (700, 200, 1272, 8)  in 29s
+    rx0   ||Hs||^2=1.2615  sigma^2=0.01069  ||Hd||^2 WALK=0.04278
+    rx1   ||Hs||^2=0.2589  sigma^2=0.01125  ||Hd||^2 WALK=0.10753
+    rx2   ||Hs||^2=1.1710  sigma^2=0.01064  ||Hd||^2 WALK=0.02716
+    rx3   ||Hs||^2=0.3542  sigma^2=0.01070  ||Hd||^2 WALK=0.13775
+  -> results/sp_indicator/dataset_ens_015_grid_noris_rndmot/energies.csv
+  completato in 32s
+
+=== Stadio B — ray tracing
+  stanza: ens_015   (4 posizioni RX, TX a [4.213933319520798, -3.5160119111275114, 2.0550181726885635])
+    rx0   LOS=True  K=8.8dB  DS=6.5ns  path corpo=2.9  pot.corpo=0.0044  (1250 frame)
+    rx1   LOS=True  K=1.7dB  DS=5.8ns  path corpo=4.6  pot.corpo=0.0056  (1250 frame)
+    rx2   LOS=True  K=7.0dB  DS=6.9ns  path corpo=2.9  pot.corpo=0.0059  (1250 frame)
+    rx3   LOS=True  K=-0.0dB  DS=4.8ns  path corpo=3.7  pot.corpo=0.0048  (1250 frame)
+  -> results/sp_indicator/dataset_ens_015_grid_noris_rndmot/paths.csv
+  completato in 241s
+
+Fatto.
