@@ -97,21 +97,25 @@ PRED_STYLE = {'ray-traced SSNR (ours)': ('Ray-traced SSNR (ours)', '#1f77b4', ''
 ROOMS3 = [('rectangular', 'Rect.'), ('L', 'L-shaped'), ('T', 'T-shaped')]
 
 
-def fig_placement(unc=2.7):
+def fig_placement(unc=2.7, fs=10):
+    """two stacked panels, one column wide (3.5 in), 10 pt text."""
     rk = pd.read_csv(P.D10 / 'placement_regret.csv'); rm = pd.read_csv(P.D10 / 'placement_regret_m.csv')
-    fig, ax = plt.subplots(1, 2, figsize=(7.16, 2.5), gridspec_kw=dict(width_ratios=[1.1, 1])); w = 0.16
-    for i, (room, lab) in enumerate(ROOMS3):
-        for j, (p, (label, color, hatch, _)) in enumerate(PRED_STYLE.items()):
-            v = rk[(rk.room == room) & (rk.predictor == p)].regret_K.values
-            if len(v):
-                ax[0].bar(i + (j - 2) * w, v[0], w * 0.9, color=color, hatch=hatch, edgecolor='white', linewidth=0.5, label=label if i == 0 else None)
-    ax[0].axhline(unc, color='gray', ls=':', lw=0.8); ax[0].set_xticks(range(3)); ax[0].set_xticklabels([l for _, l in ROOMS3])
-    ax[0].set_ylabel('$R_{10}$ (points)'); ax[0].set_title('(a) Choice among ten candidates', fontsize=9); ax[0].grid(axis='y', alpha=0.3)
-    for p, (label, color, _, mk) in PRED_STYLE.items():
-        g = rm[rm.predictor == p].groupby('m').regret.mean(); ax[1].plot(g.index, g.values, mk, color=color, ms=4, lw=1.2, label=label)
-    ax[1].axhline(unc, color='gray', ls=':', lw=0.8); ax[1].set_xticks(range(1, 11)); ax[1].set_xlabel('Number of measurements $m$'); ax[1].set_ylabel('$R(m)$ (points)')
-    ax[1].set_title('(b) Search with verification measurements', fontsize=9); ax[1].grid(alpha=0.3)
-    h, l = ax[0].get_legend_handles_labels(); fig.legend(h, l, loc='upper center', ncol=5, fontsize=7, frameon=False, bbox_to_anchor=(0.5, 1.04)); fig.tight_layout(rect=(0, 0, 1, 0.93)); save(fig, 'placement')
+    with plt.rc_context({'font.size': fs, 'axes.labelsize': fs, 'xtick.labelsize': fs, 'ytick.labelsize': fs}):
+        fig, ax = plt.subplots(2, 1, figsize=(3.5, 5.3)); w = 0.16
+        for i, (room, lab) in enumerate(ROOMS3):
+            for j, (p, (label, color, hatch, _)) in enumerate(PRED_STYLE.items()):
+                v = rk[(rk.room == room) & (rk.predictor == p)].regret_K.values
+                if len(v):
+                    ax[0].bar(i + (j - 2) * w, v[0], w * 0.9, color=color, hatch=hatch, edgecolor='white', linewidth=0.5, label=label if i == 0 else None)
+        ax[0].axhline(unc, color='gray', ls=':', lw=0.8); ax[0].set_xticks(range(3)); ax[0].set_xticklabels([l for _, l in ROOMS3])
+        ax[0].set_ylabel('$R_{10}$ (points)'); ax[0].set_title('(a) Choice among ten candidates', fontsize=fs); ax[0].grid(axis='y', alpha=0.3)
+        for p, (label, color, _, mk) in PRED_STYLE.items():
+            g = rm[rm.predictor == p].groupby('m').regret.mean(); ax[1].plot(g.index, g.values, mk, color=color, ms=5, lw=1.4, label=label)
+        ax[1].axhline(unc, color='gray', ls=':', lw=0.8); ax[1].set_xticks(range(1, 11)); ax[1].set_xlabel('Number of measurements $m$'); ax[1].set_ylabel('$R(m)$ (points)')
+        ax[1].set_title('(b) Search with verification measurements', fontsize=fs); ax[1].grid(alpha=0.3)
+        h, l = ax[0].get_legend_handles_labels()
+        fig.legend(h, l, loc='upper center', ncol=2, fontsize=fs - 1, frameon=False, bbox_to_anchor=(0.5, 1.0), columnspacing=1.0, handlelength=1.6)
+        fig.tight_layout(rect=(0, 0, 1, 0.89), h_pad=1.2); save(fig, 'placement')
 
 
 # ---------------------------------------------------------------------------------------------------------------------
