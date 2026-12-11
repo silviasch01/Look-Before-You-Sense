@@ -113,6 +113,7 @@ def fig_placement(unc=2.7, fs=10):
             g = rm[rm.predictor == p].groupby('m').regret.mean(); ax[1].plot(g.index, g.values, mk, color=color, ms=5, lw=1.4, label=label)
         ax[1].axhline(unc, color='gray', ls=':', lw=0.8); ax[1].set_xticks(range(1, 11)); ax[1].set_xlabel('Number of measurements $m$'); ax[1].set_ylabel('$R(m)$ (points)')
         ax[1].set_title('(b) Search with verification measurements', fontsize=fs); ax[1].grid(alpha=0.3)
+        ax[1].set_ylim(-0.5, 28); ax[1].legend(loc='upper right', ncol=1, fontsize=fs - 2, frameon=True, framealpha=0.9, handlelength=2.4, borderpad=0.4, labelspacing=0.3)
         h, l = ax[0].get_legend_handles_labels()
         fig.legend(h, l, loc='upper center', ncol=2, fontsize=fs - 1, frameon=False, bbox_to_anchor=(0.5, 1.0), columnspacing=1.0, handlelength=1.6)
         fig.tight_layout(rect=(0, 0, 1, 0.89), h_pad=1.2); save(fig, 'placement')
