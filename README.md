@@ -45,6 +45,7 @@ evaluation/            metrics and block bootstrap (common.py), Table III (class
 results/               released intermediate results and the files regenerated from them; make_figures.py rebuilds Figs. 2-4,
                        the k and cost figures and writes the tables of the paper to results/tables.md
 models/                the trained classifiers (PyTorch checkpoint + feature scaler + training summary)
+docs/supplementary.pdf supplementary material of the paper (Table S1, room generator); source in docs/supplementary.tex
 docs/PIPELINE.md       level 2, stage by stage, with the exact commands and their measured cost; docs/original_scripts/ = the
                        orchestration scripts as they were run for the paper (machine-specific, kept for provenance)
 paper/figures/         the figures as submitted (Fig. 1 is a drawing; the others are regenerated into figs/ by level 1)
@@ -96,6 +97,22 @@ meshes), the base-station position and the activity cell:
 python twin/predict_accuracy.py --xml my_room/my_room_activity.xml --tx=x,y,z --name my_room --activity-cell x0,x1,y0,y1 \
        --variants 3 --params results/revision/g_params_g60w_lbf.json --gpus 0,1,2     # -> results/predict/pred_my_room/map.csv
 ```
+
+## Room generator
+
+The parameters of the stochastic room generator (Section IV-A of the paper, Table S1 of `docs/supplementary.pdf`). They are
+the module-level constants of `generator/generate_ensemble.py`, the file the generator reads them from: change them there.
+Each realized room logs its own draw in `scenes/generated/<room>/room_spec.json`; `generator/rooms.csv` lists the 65 rooms.
+
+| | Value | Constant in `generator/generate_ensemble.py` |
+|---|---|---|
+| Shell | U[5, 17] x U[2.6, 8.5] x U[2.5, 4.5] m | `SHELL` |
+| Extended family | 0/1/2 corner blocks in 21/6/3 rooms of 30, concrete pillars in 7 (as realized; the design is `SHAPE_STRATA_V2`) | `SHAPE_STRATA_V2`, `CORNER_CUT_FRAC`, `PILLAR_SIDE`, `N_PILLARS_CHOICES` |
+| Partitions | 0/1/2 with probability 0.3/0.5/0.2, with doorway; minimum activity cell 3.0 x 2.6 m | `N_PARTITIONS_P`, `DOOR_WIDTH`, `PARTITION_THICKNESS`, `ACTIVITY_CELL_MIN` |
+| Materials | walls: concrete, brick, plasterboard; partitions also glass, wood; floor: concrete, wood, marble (ITU-R P.2040 classes) | `MATERIALS` |
+| Furniture | intensity U[0.15, 0.8] m^-2, hard-core radius U[0.2, 0.6] m, metallic fraction U[0, 0.6]; 12 types | `LAMBDA_FURNITURE`, `HARDCORE_RH`, `RHO_METAL`, `CATALOGUE` |
+| Nodes | BS on a perimeter wall at U[1.8, 2.6] m; 4 receivers at 1.0 m | `TX_Z`, `N_RX`, `RX_Z`, `RX_RX_MIN`, `RX_TX_MIN`, `RX_WALL_MARGIN` |
+| Seeds | one seed per room: `BASE_SEED` + room index; Latin hypercube design in blocks of 30 | `BASE_SEED`, `DESIGN_SIZE` |
 
 ## Naming used in the code and in the result files
 

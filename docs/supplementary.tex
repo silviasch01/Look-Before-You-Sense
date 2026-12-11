@@ -1,0 +1,32 @@
+\documentclass[10pt]{article}
+\usepackage[margin=2cm]{geometry}
+\usepackage{amsmath,amssymb,booktabs}
+\renewcommand{\thetable}{S\arabic{table}}
+\title{Supplementary Material\\[0.3em]\large Know Where to Look: Digital Twins Predict 5G CSI Sensing Accuracy Before Deployment}
+\author{Fabrizio Giuliano, Silvia Schilleci, Alessandra Dino, Domenico Garlisi, and Ilenia Tinnirello}
+\date{}
+\begin{document}
+\maketitle
+
+\section*{S1. Room generator}
+
+Parameters of the stochastic room generator of Section~IV-A ($\mathcal U[a,b]$: uniform on $[a,b]$).
+
+\begin{table}[h]
+  \caption{Room generator}
+  \centering
+  \begin{tabular}{@{}lp{0.75\textwidth}@{}}
+    \toprule
+    Shell & $\mathcal{U}[5,17]\times\mathcal{U}[2.6,8.5]\times\mathcal{U}[2.5,4.5]$~m; extended family: 0/1/2 corner
+    blocks in 21/6/3 rooms of 30, concrete pillars in 7 \\
+    Partitions & 0/1/2 w.p.\ 0.3/0.5/0.2, with doorway; min.\ activity cell $3.0\times2.6$~m \\
+    Materials & walls: concrete, brick, plasterboard; partitions also glass, wood; floor: concrete, wood, marble
+    (ITU-R P.2040 classes) \\
+    Furniture & intensity $\mathcal{U}[0.15,0.8]$~m$^{-2}$, hard-core radius $\mathcal{U}[0.2,0.6]$~m, metallic
+    fraction $\mathcal{U}[0,0.6]$; 12 types \\
+    Nodes & BS on a perimeter wall at $\mathcal{U}[1.8,2.6]$~m; 4 receivers at 1.0~m \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\end{document}
