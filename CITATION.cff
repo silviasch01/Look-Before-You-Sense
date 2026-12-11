@@ -1,16 +1,32 @@
 cff-version: 1.2.0
 message: "If you use this repository, please cite the paper below."
-title: "Know Where to Look: Digital Twins Predict 5G CSI Sensing Accuracy Before Deployment"
+title: "Look Before You Sense: Environment-Aware Digital Twins for Active CSI Sensing toward 6G IoT"
 type: software
 authors:
+  - family-names: Giuliano
+    given-names: Fabrizio
   - family-names: Schilleci
     given-names: Silvia
+  - family-names: Dino
+    given-names: Alessandra
+  - family-names: Garlisi
+    given-names: Domenico
+  - family-names: Tinnirello
+    given-names: Ilenia
 year: 2026
 preferred-citation:
   type: article
-  title: "Know Where to Look: Digital Twins Predict 5G CSI Sensing Accuracy Before Deployment"
+  title: "Look Before You Sense: Environment-Aware Digital Twins for Active CSI Sensing toward 6G IoT"
   authors:
+    - family-names: Giuliano
+      given-names: Fabrizio
     - family-names: Schilleci
       given-names: Silvia
+    - family-names: Dino
+      given-names: Alessandra
+    - family-names: Garlisi
+      given-names: Domenico
+    - family-names: Tinnirello
+      given-names: Ilenia
   journal: "IEEE Internet of Things Journal (submitted)"
   year: 2026

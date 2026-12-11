@@ -1,8 +1,8 @@
-# Know Where to Look: Digital Twins Predict 5G CSI Sensing Accuracy Before Deployment
+# Look Before You Sense: Environment-Aware Digital Twins for Active CSI Sensing toward 6G IoT
 
 Code, scene files, generator, trained classifiers and intermediate results of the paper
 
-> *Know Where to Look: Digital Twins Predict 5G CSI Sensing Accuracy Before Deployment*, submitted to the IEEE Internet of Things Journal, 2026.
+> *Look Before You Sense: Environment-Aware Digital Twins for Active CSI Sensing toward 6G IoT*, submitted to the IEEE Internet of Things Journal, 2026.
 
 The framework predicts, from the 3-D model of an unseen room and the base-station position alone, the accuracy of a
 CSI-based human-activity classifier at every candidate receiver position, and uses the prediction to choose where to
